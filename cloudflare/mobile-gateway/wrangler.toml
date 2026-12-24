@@ -1,0 +1,8 @@
+name = "freefall-mobile-gateway"
+main = "worker.js"
+compatibility_date = "2026-12-25"
+
+[vars]
+# Set these to your chosen OpenAI-compatible HTTPS provider.
+AI_BASE_URL = "https://api.openai.com/v1"
+AI_MODEL = "YOUR_MODEL_ID"
